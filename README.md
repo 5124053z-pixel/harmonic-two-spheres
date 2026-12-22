@@ -14,6 +14,6 @@ For a linearly full harmonic two-sphere in the unit four-sphere, let \(d\) be th
 
 The argument uses the linearized contact equation with prescribed jets to prove density of immersions in every component. Constancy of the energy nullity then allows the index to be computed at branched limits.
 
-This preprint has not undergone independent human peer review. The paper describes the use of OpenAI Codex and Claude. The PDF was typeset from the source with KaTeX and Chromium. Compiling the standalone LaTeX source may give different pagination.
+This preprint has not undergone independent human peer review. The paper describes the use of OpenAI Codex and Claude. The PDF was typeset from the source with pdfLaTeX.
 
 Copyright 2026 Akihiro Maeda. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
