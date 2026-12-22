@@ -1,0 +1,147 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Akihiro Maeda},pdftitle={Regularity, index and nullity of full harmonic two-spheres in the four-sphere}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.48em}
+\raggedbottom
+\title{Regularity, index and nullity of full harmonic two-spheres in the four-sphere}
+\author{Akihiro Maeda}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove that the linearized contact equation is surjective at every linearly full horizontal rational curve in complex projective three-space. The proof separates a bundle map from a finite interpolation problem at the branch points. Via the twistor correspondence this gives integrability of all Jacobi fields along full harmonic two-spheres in the round four-sphere. We also prove density of immersions in each component. For twistor degree $d$ and total branching order $b$, the Morse index is $4d-2$, the energy nullity is $4d+8$ and the area nullity is $4d+2-2b$.
+\end{abstract}
+
+\section{Introduction}
+Let $\varphi:S^2\to S^4$ be harmonic, with both spheres round of radius one. We assume that the map is full, meaning its image lies in no proper totally geodesic subsphere. Its area is $4\pi d$, where $d$ is the degree of its horizontal holomorphic twistor lift after a possible reversal of target orientation [7]. We write $b$ for the sum of the branch orders. The map is parametrized throughout.
+
+The complex dimension $2d+4$ of the full space of either spin follows from the dimension theory of harmonic spheres [6]. Regularity asks whether the horizontal equations have maximal rank at every lift. Bolton and Woodward [3] treated degrees three through five and Bolton and Fernández [2] treated degree six. Lemaire and Wood [7] identified the connection with Jacobi fields and exhibited failures of integrability for nonfull maps.
+
+\begin{theorem}
+For every $d\ge 3$ the full horizontal maps of degree $d$ from $\mathbb P^1$ to $\mathbb P^3$ are regular points of the contact equation. Their space is smooth of complex dimension $2d+4$. Every energy Jacobi field along a full harmonic two-sphere in $S^4$ is tangent to a smooth family of harmonic maps.
+\end{theorem}
+
+\begin{theorem}
+Immersions are dense in each component of the full harmonic maps of fixed degree. For every such map, including branched covers, the real indices and nullities satisfy
+\[
+ i_E=i_A=4d-2,\qquad n_E=4d+8,\qquad n_A=4d+2-2b .
+\]
+\end{theorem}
+
+Here $E$ refers to energy on the fixed domain and $A$ to area on normal variations. Ball and Madnick [1] give two-sided bounds in even-dimensional spheres. In $S^4$ we obtain their upper endpoint for the index and lower endpoint for the nullity. The key to passing to a branched limit is that the energy nullity remains constant while the tangential contribution changes.
+
+\section{Regularity of the contact equation}
+Set $C=\mathbb P^1$, $K=K_C$, $L=\mathcal O_C(d)$ and $V=\mathbb C^4$ with the standard nondegenerate alternating form $\omega$. Products of line bundles denote tensor products. A base point free $F\in H^0(V\otimes L)$ with four independent components gives a full map $f=[F]$. Horizontality is the equation
+\[
+ Q(F)=\omega(F,F')\,dz=0,\qquad Q(F)\in H^0(KL^2).
+\]
+Primes denote derivatives of coefficients in a local coordinate and frame. Replacing the vector by $aF$ multiplies the pairing by $a^2$. Write $B=\sum b_p p$ for the zero divisor of $df$ and $b=\deg B$. In a frame with one component identically one, $F'=z^{b_p}U$ near $p$, where $z(p)=0$ and $U(p)$ is independent of $F(p)$.
+
+\begin{lemma}
+For a full horizontal map, $b\le d-3$.
+\end{lemma}
+\begin{proof}
+This follows also from Bryant [4, (4.3)]. Since $\omega(F,F')=\omega(F,F'')=0$, the expression $\omega(F',F'')(dz)^3$ defines a section of $L^2K^3$. Indeed the extra terms under changes of frame and parameter vanish by these identities and alternation. If it vanished identically, differentiation would give $\omega(F,F''')=0$. Thus $F$ would annihilate $F,F',F'',F'''$, generically a basis by the Wronskian criterion for independent polynomials in characteristic zero. In a normalized frame the coefficient is $z^{2b_p}\omega(U,U')$. Counting zeros gives $2b\le 2d-6$.
+\end{proof}
+
+Put $A=f^*T\mathbb P^3$. The pulled-back Euler sequence is
+\[
+ 0\longrightarrow \mathcal O_C\xrightarrow{F}V\otimes L\longrightarrow A\longrightarrow0 .
+\]
+Thus sections of $A$ are represented by variations $H$ modulo multiples of $F$, globally as well since $H^1(\mathcal O_C)=0$. Since $dQ_F(aF)=2aQ(F)=0$ for any local function $a$, linearization induces the operator
+\[
+ DH=(g'-2\omega(F',H))\,dz,\qquad g=\omega(F,H).
+\]
+Indeed, $g'-2\omega(F',H)=\omega(H,F')+\omega(F,H')$. Only the combination has an intrinsic meaning in general. Let $P\subset A$ be the contact planes, the kernel of $H\mapsto g$. With $M=KL^2(-B)$ there are exact sequences
+\[
+ 0\to P\to A\to L^2\to0,\qquad
+ 0\to T_C(B)\to P\xrightarrow{D}M\to0 .
+\]
+The first map onto $L^2$ is surjective by nondegeneracy. On $P$ the operator is a bundle map. After removing $z^{b_p}$ it pairs with $-2U$, a nonzero functional on $F^\perp/\mathbb C F$ at $p$. The span of $F,U$ is Lagrangian, so the kernel is generated by the class of $U=df(z^{-b_p}\partial_z)$, with the equality understood modulo $F$. This proves the second sequence.
+
+Since $\deg T_C(B)=2+b$ and $\deg M=2d-2-b$, both first cohomology groups vanish. Thus $D(H^0(P))=H^0(M)$, $H^1(P)=0$, and every global $g$ lifts to $H^0(A)$.
+
+\paragraph{Interpolation.}
+Given $\eta\in H^0(KL^2)$, set $Z=B+B_{\rm red}$. We have $\deg Z\le 2d-6$, so $H^1(L^2(-Z))=0$. Choose a global $g$ by prescribing in each normalized frame at a branch point
+\[
+ g(z)\equiv\int_0^z\eta_p(t)\,dt\pmod {z^{b_p+1}},\qquad \eta=\eta_p(z)\,dz .
+\]
+This prescribes finite Taylor coefficients. For any lift $H$ the pairing with $F'$ vanishes on $B$, so $\eta-DH$ lies in $H^0(M)$. A section of $P$ corrects the error. This proves surjectivity, including when $B=0$. The projectivized zero set is smooth on the full base point free locus $X_d$, of dimension $4(d+1)-(2d-1)-1=2d+4$.
+
+\section{Jacobi fields and nullity}
+Choose positive spin by a target isometry, and write $\varphi=\pi\circ f$ for the twistor projection. The horizontal differential of $\pi$ is a pointwise real isomorphism, so $\varphi$ and $f$ have the same branch orders. By Lemaire and Wood [7, Theorems 2.3 and 2.5], the space of infinitesimal horizontal holomorphic deformations is identified over the reals with the energy Jacobi fields, also at branch points. It is the kernel of $D$ on $H^0(A)$. By Section 2 this is the actual tangent space of $X_d$. Every tangent vector integrates to a smooth curve in $X_d$, whose projection gives a harmonic variation. This proves Theorem 1 and gives $n_E=2(2d+4)$.
+
+\begin{proposition}
+The tangential energy Jacobi fields are naturally identified with the underlying real space of $H^0(T_C(B))$.
+\end{proposition}
+\begin{proof}
+The second exact sequence gives an injection into the horizontal deformations. Off the branch points these project to fields of the form $d\varphi(v)$ for a real vector field $v$ whose $(1,0)$ part is holomorphic with poles bounded by $B$. The projected fields extend smoothly by construction.
+
+Conversely, write a tangential Jacobi field as $d\varphi(v)$ away from the branch points. It is infinitesimally conformal by Theorem 1, since the Hopf differential of any harmonic sphere vanishes. The induced metric varies there by its Lie derivative along $v$. For the metric $\lambda^2|dz|^2$ its $(0,2)$ variation is $\lambda^2\partial_{\bar z}v^z$. Hence $v^z$ is holomorphic. Since $\lambda$ is comparable to $|z|^{b_p}$ near $p$ and the field is bounded, $v^z$ has at most a pole of order $b_p$. The projected section so obtained agrees with the field by continuity.
+\end{proof}
+
+The tangential contribution is therefore $2(3+b)$. The index and nullity comparisons of Ejiri and Micallef [5, Theorems 1.1 and 3.1] have zero correction in genus zero, even with branching. Consequently
+\[
+ i_A=i_E,\qquad n_A=n_E-2(3+b)=4d+2-2b.
+\]
+
+\section{Density of immersions}
+We show that a zero of the horizontal velocity imposes two independent complex conditions at a fixed point. It is essential here that correcting the contact equation can be done while preserving a first jet.
+
+\begin{lemma}
+For every $p\in C$, first jet evaluation from $X_d$ to the space of horizontal first jets at $p$ is a submersion at every $f\in X_d$.
+\end{lemma}
+\begin{proof}
+The target consists of a value in $\mathbb P^3$ and a linear map from $T_pC$ into the contact plane at that value. We claim that
+\[
+ D\big(H^0(A(-2p))\big)=H^0(KL^2(-p)).
+\]
+The inclusion follows by differentiation. Twist both sequences of Section 2 by $-2p$. The degrees of $T_C(B)(-2p)$ and $M(-2p)$ are $b$ and $2d-4-b$, respectively. Hence $H^1(P(-2p))=0$ and sections of $P(-2p)$ map onto $H^0(M(-2p))$. We also have $H^1(A(-2p))=0$ since $H^1(L^2(-2p))=0$.
+
+Given $\eta$ in the claimed target, put $W=B+2p$. At each point of multiplicity $m$ in $W$, prescribe the local primitive of $\eta$ with zero constant term modulo $z^{m+1}$ in a normalized frame. The total length is
+\[
+ \deg(W+W_{\rm red})\le 2b+3\le 2d-3 .
+\]
+These prescriptions therefore extend to $g\in H^0(L^2)$. At $p$ the primitive vanishes to order at least two, including when $p$ is already a branch point. Lift $g$ to $H^0(A(-2p))$. A local vector representative can be chosen to vanish to order two at $p$ by local splitting of the Euler sequence. Its pairing with $F'$ vanishes on $W$. The error thus lies in $H^0(M(-2p))$ and can be removed as above.
+
+In target coordinates, differentiating the value and velocity of a family gives the value and first derivative of its variation field. Thus an infinitesimal horizontal jet is a section of $A|_{2p}$ satisfying $DH(p)=0$. It extends to a section of $A$ because $H^1(A(-2p))=0$. The claim corrects the section to an element of $T_fX_d$ preserving the jet.
+\end{proof}
+
+In $X_d\times C$ the incidence $df(p)=0$ is the zero set of a section of the rank two bundle of horizontal velocities. The lemma gives transversality along that zero set. Its dimension, when nonempty, is $\dim X_d-1$. Projection is proper because $C$ is projective, so the branched locus is closed and contains no component of $X_d$. Immersions form a dense open subset in each component, also in the ordinary topology. The twistor correspondence [7, Theorem 2.3] transfers this to full harmonic maps of either spin. This answers the density question preceding [1, Theorem 6.4] for target $S^4$.
+
+\section{The Morse index}
+At an immersion the area index is $4d-2$ by Montiel and Urbano [8], equivalently by [1, Theorem 6.3] for $n=2$ and area $4\pi d$. By Section 3 this is also the energy index. We pass to the limit on the fixed round domain.
+
+Let $\varphi_j$ be full harmonic immersions converging smoothly to $\varphi$ as in Section 4. Smooth convergence follows from convergence of the polynomial lifts without base points. For large $j$, parallel transport along the short target geodesics identifies their pullback tangent bundles isometrically with $\varphi^*TS^4$. In these identifications the energy Jacobi operators have fixed principal symbol and smoothly converging coefficients.
+
+More explicitly, for their Hessian forms $q_j,q$ the difference is bounded in absolute value by $\epsilon_j\|V\|_{H^1}^2$ on a field $V$, with $\epsilon_j\to0$. Indeed the connections differ by uniformly small endomorphism-valued one-forms and the curvature potentials converge uniformly. Adding a fixed large multiple of $\|V\|_{L^2}^2$ to $q$ gives a form equivalent to the squared $H^1$ norm. The min--max principle applied to the shifted forms gives convergence of every ordered eigenvalue with multiplicity.
+
+If the limiting index is $i$ and the nullity is $k$, the first $i$ eigenvalues stay negative and eigenvalue $i+k+1$ stays positive. Since the nearby nullity is exactly $k=4d+8$, the intervening $k$ eigenvalues must all be zero. Thus $i=4d-2$, completing the proof of Theorem 2.
+
+For comparison, with $n=2$ and genus zero the quantities in [1, (6.2)--(6.3)] are $R=b_1=b$, $M=4d-2$ and $N=4d+2-2b$. The cohomological corrections vanish, giving
+\[
+ 4d-2-2b\le i_A\le4d-2,\qquad 4d+2-2b\le n_A\le4d+2+2b .
+\]
+For $b>0$ the two equalities in Theorem 2 select opposite ends of these intervals.
+
+\paragraph{Disclosure.}
+OpenAI Codex assisted with the mathematical arguments, drafting and verification. Claude assisted with the literature review and a preliminary check of the regularity argument. This preprint has not undergone independent human peer review.
+
+\begin{thebibliography}{9}
+\bibitem{BM} G. Ball and J. Madnick, The second variation of 2-spheres in the $2n$-sphere, preprint (2026). \url{https://arxiv.org/abs/2609.17887}
+\bibitem{BF} J. Bolton and L. Fernández, Regularity of the space of harmonic 2-spheres in the unit 4-sphere, OCAMI Studies 3 (2009), 119--128. \url{https://fsw01.bcc.cuny.edu/luis.fernandez01/web/research/regins4final.pdf}
+\bibitem{BW} J. Bolton and L. M. Woodward, The space of harmonic two-spheres in the unit four-sphere, Tohoku Math. J. 58 (2006), 231--236. \url{https://doi.org/10.2748/tmj/1156256402}
+\bibitem{B} R. L. Bryant, Notes on projective, contact, and null curves, preprint (2019). \url{https://arxiv.org/abs/1905.06117}
+\bibitem{EM} N. Ejiri and M. Micallef, Comparison between second variation of area and second variation of energy of a minimal surface. \url{https://arxiv.org/abs/0708.2188}
+\bibitem{F} L. Fernández, The dimension and structure of the space of harmonic 2-spheres in the $m$-sphere, Ann. of Math. 175 (2012), 1093--1125. \url{https://doi.org/10.4007/annals.2012.175.3.3}
+\bibitem{LW} L. Lemaire and J. C. Wood, Jacobi fields along harmonic 2-spheres in 3- and 4-spheres are not all integrable, Tohoku Math. J. 61 (2009), 165--204. \url{https://doi.org/10.2748/tmj/1245849442}
+\bibitem{MU} S. Montiel and F. Urbano, Second variation of superminimal surfaces into self-dual Einstein four-manifolds, Trans. Amer. Math. Soc. 349 (1997), 2253--2269. \url{https://doi.org/10.1090/S0002-9947-97-01933-8}
+\end{thebibliography}
+\end{document}
